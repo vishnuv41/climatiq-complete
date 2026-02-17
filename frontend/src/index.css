@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-none::-webkit-scrollbar { display: none; }
+
+@keyframes wind-flow {
+  0% { stroke-dashoffset: 260; opacity: 0; }
+  20% { opacity: 1; }
+  100% { stroke-dashoffset: -260; opacity: 0; }
+}
+.wind-path {
+  stroke-dasharray: 260;
+  stroke-dashoffset: 260;
+  animation: wind-flow linear infinite;
+  opacity: 0.9;
+  stroke-linecap: round;
+}
